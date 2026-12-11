@@ -8,6 +8,10 @@ I study Data Science at the University of Science, Vietnam National University H
 
 After my internship, I built a payment investigation prototype with account-scoped ledger lookups and human review. Its policy retriever combines BM25, multilingual E5 and a cross-encoder. On 20 core development queries, reranking achieved 0.725 nDCG@5 versus 0.519 for BM25. The repository includes the retrieval source, results for both evaluation cohorts and two synthetic demos of the internal M10 workflow.
 
+**[SafeShift](https://github.com/tantdna2/safeshift-portfolio)**
+
+My undergraduate thesis studies industrial inspection images. A false-safe error occurs when a vision-language model labels a hazardous scene as normal. The portfolio illustrates how a reviewer can examine a flagged case and record a decision.
+
 **[Cross-lingual aspect sentiment classification](https://github.com/tantdna2/cross-lingual-absa-portfolio)**
 
 How well can a model trained on English reviews identify sentiment toward a given aspect in Vietnamese, German and Chinese? Our team compared mBERT, XLM-R and mT5 across restaurant and phone reviews. The portfolio includes the model code, transfer settings, publisher instructions for M-ABSA and verified counts for all 24 split files.
