@@ -1,21 +1,20 @@
 # Nguyen Anh Tan
 
-I study Data Science at the University of Science, Vietnam National University Ho Chi Minh City. I work on multilingual NLP and email agents, and I am looking for an AI Engineer internship or trainee role in Vietnam.
+Data Science student at the University of Science, Vietnam National University Ho Chi Minh City. I built an email agent prototype during my internship at Viettel. I am looking for an AI Engineering internship or trainee role, with a particular interest in financial applications and multilingual models.
 
-## Selected projects
+## Selected work
 
-**[PayViet AI Copilot](https://github.com/tantdna2/payviet-ai-copilot)**
+| Project | Engineering question | Try it |
+|---|---|---|
+| [PayViet AI Copilot](https://github.com/tantdna2/payviet-ai-copilot) | Can a support agent cite the policy that applied on a given date and respect the reviewer's access level? | [Offline RAG demo](https://github.com/tantdna2/payviet-ai-copilot#run-the-retriever) · [M10 recordings](https://github.com/tantdna2/payviet-ai-copilot#payviet-ai-copilot) |
+| [SafeShift](https://github.com/tantdna2/safeshift-ai) | What happens when a vision-language model overlooks a hazard and a second model disagrees? | [Run Studio on CPU](https://github.com/tantdna2/safeshift-ai#run-on-cpu) · [Review a case](https://github.com/tantdna2/safeshift-ai/blob/main/assets/case.png) |
+| [Multilingual ABSA](https://github.com/tantdna2/multilingual-absa) | Can an English-trained model classify sentiment about one aspect in German, Vietnamese and Chinese? | [Compare models](https://github.com/tantdna2/multilingual-absa#reported-results) · [Inspect filtering](https://github.com/tantdna2/multilingual-absa#what-survives-preprocessing) |
+| [Email Agent V1](https://github.com/tantdna2/email-agent-v1) | How do you prevent a stale approval from sending the wrong revision? | [Offline demo](https://github.com/tantdna2/email-agent-v1#offline-quick-start) · [Docker API](https://github.com/tantdna2/email-agent-v1#run-the-http-demo-with-docker) |
 
-After my internship, I built a payment investigation prototype with account-scoped ledger lookups and human review. Its policy retriever combines BM25, multilingual E5 and a cross-encoder. On 20 core development queries, reranking achieved 0.725 nDCG@5 versus 0.519 for BM25. The repository includes the retrieval source, results for both evaluation cohorts and two synthetic demos of the internal M10 workflow.
+### What I learned
 
-**[SafeShift](https://github.com/tantdna2/safeshift-portfolio)**
+**Retrieval.** In PayViet, hybrid retrieval with reranking reached **0.725 nDCG@5** against **0.519** for BM25 on 20 core development queries. On the broader 34-query cohort, reranking improved ordering but slightly reduced recall. The public demo runs the retriever. The separate M10 recordings show an internal prototype that has not passed acceptance.
 
-My undergraduate thesis studies industrial inspection images. A false-safe error occurs when a vision-language model labels a hazardous scene as normal. The portfolio illustrates how a reviewer can examine a flagged case and record a decision.
+**Model evaluation.** In my SafeShift thesis I study false-safe errors in industrial inspection. The repository separates retrospective training-set analysis from the synthetic cases used to demonstrate the review interface.
 
-**[Cross-lingual aspect sentiment classification](https://github.com/tantdna2/cross-lingual-absa-portfolio)**
-
-How well can a model trained on English reviews identify sentiment toward a given aspect in Vietnamese, German and Chinese? Our team compared mBERT, XLM-R and mT5 across restaurant and phone reviews. The portfolio includes the model code, transfer settings, publisher instructions for M-ABSA and verified counts for all 24 split files.
-
-**[Email Agent V1](https://github.com/tantdna2/email-agent-portfolio)**
-
-During my internship at Viettel in Ho Chi Minh City, I built a Python prototype that prepares a summary and reply draft for each new message from a designated Gmail sender. The operator can request edits or approve the current draft in Telegram.
+**Multilingual NLP.** For our ABSA project I handled Chinese preprocessing, model training and error analysis. The team reported **71.3% mean zero-shot Macro-F1** over six language–domain pairs. The repository explains how a whitespace filter changes the Chinese evaluation population.
